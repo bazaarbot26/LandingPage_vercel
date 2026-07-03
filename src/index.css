@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-50: #f0fdf4;
+  --color-forest-100: #dcfce7;
+  --color-forest-200: #bbf7d0;
+  --color-forest-300: #86efac;
+  --color-forest-400: #4ade80;
+  --color-forest-500: #1E6B43;
+  --color-forest-600: #185535;
+  --color-forest-700: #123F27;
+  --color-forest-800: #0C2A1A;
+  --color-forest-900: #06150D;
+
+  --color-wa-green: #25D366;
+  --color-wa-teal: #128C7E;
+  --color-wa-dark: #075E54;
+  --color-wa-chat: #efeae2;
+
+  --font-sans: 'Outfit', 'Inter', system-ui, sans-serif;
+
+  --shadow-premium: 0 4px 20px -2px rgba(30, 107, 67, 0.08), 0 2px 8px -1px rgba(0, 0, 0, 0.04);
+  --shadow-premium-lg: 0 10px 30px -5px rgba(30, 107, 67, 0.12), 0 4px 12px -2px rgba(0, 0, 0, 0.06);
+  --shadow-glow: 0 0 40px 8px rgba(30, 107, 67, 0.15);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-slate-800 font-sans antialiased;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 20px 4px rgba(30, 107, 67, 0.2); }
+  50% { box-shadow: 0 0 40px 8px rgba(30, 107, 67, 0.4); }
+}
+.animate-glow {
+  animation: glow-pulse 3s ease-in-out infinite;
+}
+
+button, a, select, [role="button"] {
+  cursor: pointer;
+}
