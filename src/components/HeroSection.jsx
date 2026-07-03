@@ -160,7 +160,7 @@ export default function HeroSection() {
             {/* Stat 1 */}
             <motion.div variants={metricFade}>
               <p className="text-3xl sm:text-4xl font-extrabold">
-                <CountUp target={12} prefix="₨ " suffix="M+" />
+                <CountUp target={1} prefix="₨ " suffix="M+" />
               </p>
               <p className="mt-2 text-xs font-bold uppercase tracking-wider text-forest-100">
                 Automated Revenue
@@ -180,12 +180,17 @@ export default function HeroSection() {
             {/* Stat 3 */}
             <motion.div variants={metricFade}>
               <p className="text-3xl sm:text-4xl font-extrabold">
-                <CountUp target={25000} suffix="+" />
+                <CountUp target={2500} suffix="+" />
               </p>
               <p className="mt-2 text-xs font-bold uppercase tracking-wider text-forest-100">
                 Completed Negotiations
               </p>
             </motion.div>
+          </div>
+
+          {/* Disclaimer */}
+          <div className="mt-8 pt-6 border-t border-white/10 text-xs font-medium tracking-wide text-forest-100/70">
+            *Disclaimer: This is expected by SahulatKaar in its first year.
           </div>
         </div>
       </motion.div>
